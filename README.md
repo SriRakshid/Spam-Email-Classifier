@@ -197,7 +197,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Issues**: [GitHub Issues](https://github.com/yourusername/spam-email-classifier/issues)
 - **Discussions**: [GitHub Discussions](https://github.com/yourusername/spam-email-classifier/discussions)
-- **Email**: your.email@example.com
+- **Email**: srirakshid.com
 
 ## 🔮 Future Enhancements
 
@@ -236,3 +236,4 @@ Top features that distinguish spam from ham:
 **Made with ❤️ using Python, Scikit-learn, and Streamlit**
 
 *Last updated: January 2025*
+
